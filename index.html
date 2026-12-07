@@ -276,6 +276,7 @@ section{position:relative;margin:0 14px 46px;text-align:center}
 .cp-title{font-family:var(--caps);font-weight:600;font-size:23px;letter-spacing:.1em;line-height:1.35;color:var(--bur-700);margin:14px 0 10px;position:relative;z-index:3}
 .cp-names{font-family:var(--serif);font-weight:500;font-size:27px;line-height:1.3;color:var(--bur-800);position:relative;z-index:3}
 .cp-rule{width:120px;height:1px;margin:24px auto;background:linear-gradient(90deg,transparent,var(--gold-3),transparent);position:relative;z-index:3}
+.k sup{font-size:.62em;vertical-align:top;position:relative;top:-.15em;letter-spacing:.05em;margin-left:.04em}
 </style>
 </head>
 <body class="locked">
@@ -293,7 +294,7 @@ section{position:relative;margin:0 14px 46px;text-align:center}
     <div class="flap f-r"><div class="v"></div><svg viewBox="0 0 100 100" preserveAspectRatio="none"><path class="g1" d="M100 0L50 50L100 100"/><path class="g2" d="M100 0L50 50L100 100"/><path class="g3" d="M100 0L50 50L100 100"/><path class="st" d="M100 6L56 50L100 94"/></svg></div>
     <div class="flap f-t"><div class="v"></div><svg viewBox="0 0 100 100" preserveAspectRatio="none"><path class="g1" d="M0 0L50 50L100 0"/><path class="g2" d="M0 0L50 50L100 0"/><path class="g3" d="M0 0L50 50L100 0"/><path class="st" d="M6 0L50 44L94 0"/></svg></div>
     <div class="intro-top">
-      <div class="itc-logo" role="img" aria-label="Ireland Tamil Catholics logo"></div>
+      <div class="itc-logo" role="img" aria-label="Ireland Tamil Catholic Community logo"></div>
       <div class="dear" id="dear"></div>
       <div class="from caps">You are invited by</div>
       <div class="intro-names script foil" data-bind="hosts_intro"></div>
@@ -393,11 +394,11 @@ document.querySelectorAll('img[data-a]').forEach(i=>{const v=IMG_ASSETS[i.datase
    ✎  EDIT YOUR INVITATION HERE — change the text between the quotes.
    ===================================================================== */
 const CONFIG = {
-  hosts:          "Ireland Tamil Catholics",
-  kicker:         "JOIN US<br>FOR THE 3RD ANNUAL ITC",
+  hosts:          "Ireland Tamil Catholic Community",
+  kicker:         "JOIN US<br>FOR THE 3<sup>RD</sup> ITC",
   titleScript:    "Christmas",
   titleCaps:      "PARTY",
-  eventTitle:     "3rd Annual ITC Christmas Party",
+  eventTitle:     "3rd ITC Christmas Party",
   dateTime:       "2026-12-12T15:30",
   endTime:        "2026-12-12T20:30",
   timeLabel:      "FROM 3:30 PM",
@@ -422,7 +423,7 @@ const cap = s => s.charAt(0)+s.slice(1).toLowerCase();
 const timeText = CONFIG.timeLabel.replace(/^AT\s*/i,"");
 
 const bind = {
-  hosts: CONFIG.hosts, hosts_intro: "Ireland Tamil<br>Catholics", kicker: CONFIG.kicker, title_script: CONFIG.titleScript, title_caps: CONFIG.titleCaps,
+  hosts: CONFIG.hosts, hosts_intro: "Ireland Tamil<br>Catholic Community", kicker: CONFIG.kicker, title_script: CONFIG.titleScript, title_caps: CONFIG.titleCaps,
   weekday: DAYS[start.getDay()], month: MONTHS[start.getMonth()], day: start.getDate(), year: start.getFullYear(),
   time_label: CONFIG.timeLabel, time_text: timeText, venue: CONFIG.venue.toUpperCase(), address_html: CONFIG.address.replace(/<br\s*\/?>/gi,", "),
   venue_line: CONFIG.venue, venue_full: "<b>"+CONFIG.venue+"</b><br>"+CONFIG.address.replace(/, /g,",<br>"), tagline: CONFIG.tagline,
